@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Digital CV and Personal Portfolio of Hayu Puspita Ningsih — Informatics & Software Engineering Technology Student at Politeknik Indonusa Surakarta." />
+  <title>Hayu Puspita Ningsih | Digital CV &amp; IT Portfolio</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Subtle Tech Background Decorations -->
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Top Interactive Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Hayu Puspita Ningsih Home">
+        <span class="brand-mark">&lt;HP/&gt;</span>
+        <span class="brand-text">Hayu Puspita</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#organizations" class="nav-link">Activities</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode"
+          title="Toggle Dark / Light Mode">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <button type="button" class="btn btn-primary btn-sm download-cv-trigger" id="navDownloadCv">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Download CV</span>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="navLinks">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container cv-wrapper">
+    <!-- PROFILE HEADER -->
+    <section class="profile-header card reveal" aria-labelledby="profileName">
+      <!-- Tech Decorative Elements inside Header (Laptop, Coding & Digital Grid) -->
+      <div class="header-tech-decor" aria-hidden="true">
+        <div class="code-chip chip-1">
+          <i class="fa-solid fa-laptop-code"></i>
+          <span>Software Engineering</span>
+        </div>
+        <div class="code-chip chip-2">
+          <i class="fa-solid fa-terminal"></i>
+          <span>NIM: B25025</span>
+        </div>
+        <svg class="laptop-svg" viewBox="0 0 220 130" fill="none">
+          <path d="M12 22 H86 L108 44 H196" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 4" />
+          <rect x="86" y="48" width="96" height="58" rx="7" stroke="currentColor" stroke-width="1.6" fill="currentColor"
+            fill-opacity="0.06" />
+          <line x1="98" y1="64" x2="134" y2="64" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          <line x1="98" y1="74" x2="162" y2="74" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            opacity="0.65" />
+          <line x1="98" y1="84" x2="146" y2="84" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            opacity="0.45" />
+          <path d="M74 108 H194 L204 118 H64 Z" stroke="currentColor" stroke-width="1.6" fill="currentColor"
+            fill-opacity="0.08" />
+          <circle cx="196" cy="44" r="3.5" fill="currentColor" />
+          <circle cx="12" cy="22" r="3" fill="currentColor" />
+        </svg>
+      </div>
+
+      <div class="profile-header-grid">
+        <!-- Left: Profile Photo -->
+        <div class="profile-photo-col">
+          <div class="photo-frame">
+            <!-- Replace assets/profile-placeholder.svg with your own photo (e.g., assets/profile.jpg) -->
+            <img src="assets/profile.JPEG" alt="Portrait of Hayu Puspita Ningsih" class="profile-photo" />
+            <span class="status-badge" title="Open for IT Internships &amp; Collaborations">
+              <span class="status-dot"></span>
+              Open to Opportunities
+            </span>
+          </div>
+        </div>
+
+        <!-- Right: Identity & Intro -->
+        <div class="profile-info-col">
+          <div class="identity-tags">
+            <span class="role-pill">
+              <i class="fa-solid fa-code"></i> IT Student &amp; Aspiring Software Developer
+            </span>
+            <span class="nim-pill">
+              <i class="fa-regular fa-id-card"></i> NIM: B25025
+            </span>
+          </div>
+
+          <h1 class="profile-name" id="profileName">Hayu Puspita Ningsih</h1>
+
+          <div class="profile-meta">
+            <span>
+              <i class="fa-solid fa-location-dot"></i>
+              Ponorogo, East Java, Indonesia
+            </span>
+            <span>
+              <i class="fa-solid fa-graduation-cap"></i>
+              Politeknik Indonusa Surakarta
+            </span>
+            <span>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:puspitaningsihhayu@gmail.com">puspitaningsihhayu@gmail.com</a>
+            </span>
+          </div>
+
+          <p class="profile-tagline">
+            "An enthusiastic Informatics student with an interest in software development,
+            information technology, and digital innovation. Passionate about learning new
+            technologies, developing skills, and creating meaningful digital solutions."
+          </p>
+
+          <div class="profile-cta-row">
+            <button type="button" class="btn btn-primary download-cv-trigger" id="heroDownloadCv">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>Download CV (PDF)</span>
+            </button>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Contact Me</span>
+            </a>
+            <div class="hero-socials" aria-label="Quick Social Links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+                title="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+                title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+                title="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TWO-COLUMN DIGITAL CV BODY -->
+    <div class="cv-two-column">
+      <!-- LEFT COLUMN (SIDEBAR) -->
+      <aside class="cv-sidebar">
+        <!-- Personal Profile Quick Summary -->
+        <section class="card sidebar-card reveal">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-user-check"></i></span>
+            <h2>Personal Profile</h2>
+          </div>
+          <ul class="info-list">
+            <li>
+              <span class="info-label">Full Name</span>
+              <span class="info-value">Hayu Puspita Ningsih</span>
+            </li>
+            <li>
+              <span class="info-label">Student ID (NIM)</span>
+              <span class="info-value">B25025</span>
+            </li>
+            <li>
+              <span class="info-label">Field of Study</span>
+              <span class="info-value">Software Engineering Technology / Informatics</span>
+            </li>
+            <li>
+              <span class="info-label">Institution</span>
+              <span class="info-value">Politeknik Indonusa Surakarta</span>
+            </li>
+            <li>
+              <span class="info-label">Domicile</span>
+              <span class="info-value">Ponorogo, East Java</span>
+            </li>
+            <li>
+              <span class="info-label">Email</span>
+              <span class="info-value">
+                <a href="mailto:puspitaningsihhayu@gmail.com">puspitaningsihhayu@gmail.com</a>
+              </span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section class="card sidebar-card reveal" id="skills">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-laptop-code"></i></span>
+            <h2>Technical Skills</h2>
+          </div>
+
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span><i class="fa-brands fa-html5"></i> HTML &amp; CSS</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"
+                aria-label="HTML and CSS proficiency">
+                <div class="progress-fill" data-progress="90"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                <span class="skill-percent">82%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"
+                aria-label="JavaScript proficiency">
+                <div class="progress-fill" data-progress="82"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span><i class="fa-brands fa-python"></i> Python</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Python proficiency">
+                <div class="progress-fill" data-progress="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span><i class="fa-brands fa-java"></i> Java Programming</span>
+                <span class="skill-percent">78%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Java Programming proficiency">
+                <div class="progress-fill" data-progress="78"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span><i class="fa-solid fa-database"></i> Database Management (SQL)</span>
+                <span class="skill-percent">84%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Database Management SQL proficiency">
+                <div class="progress-fill" data-progress="84"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span><i class="fa-solid fa-pen-ruler"></i> UI/UX Design</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"
+                aria-label="UI/UX Design proficiency">
+                <div class="progress-fill" data-progress="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span><i class="fa-solid fa-microchip"></i> Computer Hardware</span>
+                <span class="skill-percent">86%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Computer Hardware proficiency">
+                <div class="progress-fill" data-progress="86"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span><i class="fa-solid fa-file-word"></i> Microsoft Office</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Microsoft Office proficiency">
+                <div class="progress-fill" data-progress="92"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SOFT SKILLS -->
+        <section class="card sidebar-card reveal">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-sparkles"></i></span>
+            <h2>Soft Skills</h2>
+          </div>
+
+          <div class="soft-skills-grid">
+            <div class="soft-skill-pill">
+              <i class="fa-solid fa-comments"></i>
+              <span>Communication</span>
+            </div>
+            <div class="soft-skill-pill">
+              <i class="fa-solid fa-people-group"></i>
+              <span>Teamwork</span>
+            </div>
+            <div class="soft-skill-pill">
+              <i class="fa-solid fa-lightbulb"></i>
+              <span>Problem Solving</span>
+            </div>
+            <div class="soft-skill-pill">
+              <i class="fa-solid fa-palette"></i>
+              <span>Creativity</span>
+            </div>
+            <div class="soft-skill-pill">
+              <i class="fa-solid fa-clock"></i>
+              <span>Time Management</span>
+            </div>
+            <div class="soft-skill-pill">
+              <i class="fa-solid fa-arrows-rotate"></i>
+              <span>Adaptability</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tech Decor Mini Card -->
+        <section class="card sidebar-card tech-quote-card reveal">
+          <div class="tech-code-window">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <pre class="code-snippet"><code><span class="c-keyword">const</span> <span class="c-var">mindset</span> = {
+  <span class="c-prop">curiosity</span>: <span class="c-str">"high"</span>,
+  <span class="c-prop">focus</span>: <span class="c-str">"Software &amp; Web"</span>,
+  <span class="c-prop">growth</span>: <span class="c-bool">true</span>
+};</code></pre>
+          </div>
+        </section>
+      </aside>
+
+      <!-- RIGHT COLUMN (MAIN CONTENT) -->
+      <div class="cv-main">
+        <!-- ABOUT ME -->
+        <section class="card main-card reveal" id="about">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-address-card"></i></span>
+            <h2>About Me</h2>
+          </div>
+
+          <p class="about-text">
+            I am an Informatics and Software Engineering Technology student at
+            <strong>Politeknik Indonusa Surakarta</strong> with a strong passion for modern
+            technology, application development, programming, and clean website design. I enjoy
+            turning ideas into structured, user-centered digital products through thoughtful code
+            and intuitive interfaces.
+          </p>
+          <p class="about-text">
+            Known as a <strong>creative, communicative, and responsible</strong> individual with a
+            high enthusiasm for continuous learning, I thrive both in collaborative team
+            environments and independent problem-solving—always eager to explore emerging tools
+            and contribute to impactful software projects.
+          </p>
+
+          <div class="highlights-row">
+            <div class="highlight-box">
+              <i class="fa-solid fa-code-branch"></i>
+              <div>
+                <strong>Full-Stack Curiosity</strong>
+                <span>Web, Logic &amp; Databases</span>
+              </div>
+            </div>
+            <div class="highlight-box">
+              <i class="fa-solid fa-award"></i>
+              <div>
+                <strong>90.50 Avg. Score</strong>
+                <span>SMKN 1 Badegan Graduate</span>
+              </div>
+            </div>
+            <div class="highlight-box">
+              <i class="fa-solid fa-handshake"></i>
+              <div>
+                <strong>Team &amp; Leadership</strong>
+                <span>Active Campus Organizer</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="card main-card reveal" id="education">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+            <h2>Education</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <h3>Politeknik Indonusa Surakarta</h3>
+                  <span class="badge badge-primary">Current</span>
+                </div>
+                <p class="timeline-subtitle">
+                  Software Engineering Technology / Informatics (NIM: B25025)
+                </p>
+                <p class="timeline-desc">
+                  Pursuing applied informatics and software engineering with coursework focused on
+                  programming fundamentals, web development, database systems, UI/UX principles, and
+                  software architecture.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <h3>SMKN 1 Badegan</h3>
+                  <span class="badge badge-accent">Avg. Score: 90.50</span>
+                </div>
+                <p class="timeline-subtitle">Vocational High School</p>
+                <p class="timeline-desc">
+                  Graduated with strong academic achievement (average score of <strong>90.50</strong>),
+                  building a solid foundation in technical discipline, analytical thinking, and
+                  practical computing skills.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- WORK EXPERIENCE -->
+        <section class="card main-card reveal" id="experience">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-briefcase"></i></span>
+            <h2>Work Experience</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <h3>Software Development Intern</h3>
+                  <span class="badge badge-primary">Internship</span>
+                </div>
+                <p class="timeline-subtitle">
+                  Software / Application Development Company
+                </p>
+                <p class="timeline-desc">
+                  Gained hands-on industry exposure in an application development environment,
+                  learning real-world software engineering workflows—from requirement analysis and
+                  interface implementation to collaborative debugging, documentation, and testing.
+                </p>
+                <ul class="bullet-points">
+                  <li>Observed and participated in structured software development lifecycle (SDLC) processes.</li>
+                  <li>Collaborated with developers and designers to deliver responsive, clean application components.
+                  </li>
+                  <li>Strengthened practical troubleshooting, version control awareness, and professional communication.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- TRAINING & CERTIFICATIONS -->
+        <section class="card main-card reveal" id="certifications">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-certificate"></i></span>
+            <h2>Training &amp; Certifications</h2>
+          </div>
+
+          <div class="cert-grid">
+            <article class="cert-card interactive-card">
+              <div class="cert-icon-wrap cert-blue">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div class="cert-body">
+                <span class="cert-issuer">Coursera</span>
+                <h3>Software Development Training</h3>
+                <p>
+                  Completed structured training covering core software engineering concepts,
+                  programming logic, clean coding practices, and collaborative application building.
+                </p>
+              </div>
+            </article>
+
+            <article class="cert-card interactive-card">
+              <div class="cert-icon-wrap cert-navy">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <div class="cert-body">
+                <span class="cert-issuer">Cisco</span>
+                <h3>Computer Hardware Training</h3>
+                <p>
+                  Trained in computer architecture, hardware assembly, peripheral configuration,
+                  diagnostic troubleshooting, and essential IT system maintenance.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ORGANIZATION & ACTIVITIES -->
+        <section class="card main-card reveal" id="organizations">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-users"></i></span>
+            <h2>Organization &amp; Activities</h2>
+          </div>
+
+          <div class="org-grid">
+            <article class="org-card interactive-card">
+              <div class="org-icon">
+                <i class="fa-solid fa-bullhorn"></i>
+              </div>
+              <h3>HIMA PROTEKSA</h3>
+              <span class="org-role">PDD Division (Publication, Decoration &amp; Documentation)</span>
+              <p>
+                Managed visual branding, digital publication assets, and event documentation to
+                strengthen student association outreach and campus communication.
+              </p>
+            </article>
+
+            <article class="org-card interactive-card">
+              <div class="org-icon">
+                <i class="fa-solid fa-camera-retro"></i>
+              </div>
+              <h3>Event Committee</h3>
+              <span class="org-role">Media and Documentation</span>
+              <p>
+                Produced creative visual media, photography coverage, and post-event digital
+                archives while coordinating closely with cross-functional event teams.
+              </p>
+            </article>
+
+            <article class="org-card interactive-card">
+              <div class="org-icon">
+                <i class="fa-solid fa-microphone-lines"></i>
+              </div>
+              <h3>Tech Seminar Organizer</h3>
+              <span class="org-role">Seminar and Technology Event Organizer</span>
+              <p>
+                Planned and executed technology seminars and workshops, facilitating speaker
+                coordination, participant engagement, and technical logistics.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- PROJECT PORTFOLIO -->
+        <section class="card main-card reveal" id="projects">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-diagram-project"></i></span>
+            <h2>Project Portfolio</h2>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card interactive-card">
+              <div class="project-banner banner-1">
+                <i class="fa-solid fa-globe"></i>
+                <span class="project-tag">Web Design &amp; Frontend</span>
+              </div>
+              <div class="project-body">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                  A responsive digital CV and personal branding website featuring light/dark themes,
+                  smooth scroll navigation, animated skill metrics, and instant PDF CV generation.
+                </p>
+                <div class="tech-stack">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                </div>
+                <button type="button" class="project-detail-btn" data-project="portfolio">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card interactive-card">
+              <div class="project-banner banner-2">
+                <i class="fa-solid fa-database"></i>
+                <span class="project-tag">Information System</span>
+              </div>
+              <div class="project-body">
+                <h3>Student Database Management System</h3>
+                <p>
+                  A structured academic data management concept enabling fast CRUD operations,
+                  student record filtering, GPA tracking, and relational SQL data integrity.
+                </p>
+                <div class="tech-stack">
+                  <span>SQL</span>
+                  <span>Java / Python</span>
+                  <span>UI Design</span>
+                </div>
+                <button type="button" class="project-detail-btn" data-project="database">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card interactive-card">
+              <div class="project-banner banner-3">
+                <i class="fa-solid fa-robot"></i>
+                <span class="project-tag">AI Concept &amp; UI/UX</span>
+              </div>
+              <div class="project-body">
+                <h3>AI-Based Learning Assistant Concept</h3>
+                <p>
+                  An intelligent study companion concept designed to help IT students summarize
+                  coding materials, practice quizzes, and receive personalized study roadmaps.
+                </p>
+                <div class="tech-stack">
+                  <span>Python</span>
+                  <span>UI/UX</span>
+                  <span>AI Workflow</span>
+                </div>
+                <button type="button" class="project-detail-btn" data-project="ai-assistant">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="card main-card contact-section reveal" id="contact">
+          <div class="section-heading">
+            <span class="section-icon"><i class="fa-solid fa-paper-plane"></i></span>
+            <h2>Get In Touch</h2>
+          </div>
+
+          <p class="contact-intro">
+            I welcome internship opportunities, technology collaborations, and meaningful
+            conversations about software development. Feel free to reach out through any of the
+            channels below or send a direct message.
+          </p>
+
+          <div class="contact-cards-grid">
+            <a href="mailto:puspitaningsihhayu@gmail.com" class="contact-channel interactive-card">
+              <div class="channel-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">Email</span>
+                <span class="channel-value">puspitaningsihhayu@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"
+              class="contact-channel interactive-card">
+              <div class="channel-icon"><i class="fa-brands fa-instagram"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">Instagram</span>
+                <span class="channel-value">@hayupuspita</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+              class="contact-channel interactive-card">
+              <div class="channel-icon"><i class="fa-brands fa-github"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">GitHub</span>
+                <span class="channel-value">github.com/hayupuspita</span>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer"
+              class="contact-channel interactive-card">
+              <div class="channel-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">LinkedIn</span>
+                <span class="channel-value">Hayu Puspita Ningsih</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="contact-action-bar">
+            <button type="button" class="btn btn-primary" id="openContactModal">
+              <i class="fa-solid fa-message"></i>
+              <span>Contact Me</span>
+            </button>
+            <button type="button" class="btn btn-outline" id="copyEmailBtn">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Email Address</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        &copy; <span id="currentYear"></span> <strong>Hayu Puspita Ningsih</strong> &bull;
+        Informatics &amp; Software Engineering Technology (NIM: B25025)
+      </p>
+      <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+        <span>Back to Top</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle"
+    hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close project details">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="modal-tag" id="modalProjectTag"></span>
+      <h3 class="modal-title" id="modalProjectTitle"></h3>
+      <p class="modal-desc" id="modalProjectDesc"></p>
+      <div class="modal-highlights">
+        <h4>Key Highlights</h4>
+        <ul id="modalProjectList"></ul>
+      </div>
+      <div class="tech-stack" id="modalProjectTech"></div>
+    </div>
+  </div>
+
+  <!-- CONTACT MODAL -->
+  <div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle"
+    hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeContactModal" aria-label="Close contact form">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="modal-tag">Direct Message</span>
+      <h3 class="modal-title" id="contactModalTitle">Contact Hayu Puspita Ningsih</h3>
+      <p class="modal-desc">
+        Send a message directly or open your default mail client addressed to
+        <strong>puspitaningsihhayu@gmail.com</strong>.
+      </p>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="senderName">Your Name</label>
+          <input type="text" id="senderName" name="senderName" placeholder="e.g., Alex Pratama" required />
+        </div>
+        <div class="form-group">
+          <label for="senderEmail">Your Email</label>
+          <input type="email" id="senderEmail" name="senderEmail" placeholder="name@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="senderMessage">Message</label>
+          <textarea id="senderMessage" name="senderMessage" rows="4"
+            placeholder="Write your inquiry or collaboration idea..." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Send Message</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
